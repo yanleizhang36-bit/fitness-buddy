@@ -1,0 +1,868 @@
+{
+  "users": [
+    {
+      "id": "user_1",
+      "nickname": "肌肉狂人阿杰",
+      "gender": "male",
+      "age": 28,
+      "avatar": "💪",
+      "goals": ["增肌"],
+      "level": "大佬",
+      "activities": ["力量"],
+      "gym": "威尔士健身（国贸店）",
+      "timeSlots": ["早晨", "晚上"],
+      "lastActive": "2026-04-20T08:30:00Z",
+      "appointmentCount": 47,
+      "bio": "卧推120kg，硬拉180kg。专注力量举5年，带过10+学员"
+    },
+    {
+      "id": "user_2",
+      "nickname": "小敏健身记",
+      "gender": "female",
+      "age": 24,
+      "avatar": "🏃‍♀️",
+      "goals": ["减脂", "塑形"],
+      "level": "进阶",
+      "activities": ["有氧", "瑜伽"],
+      "gym": "超级猩猩（望京SOHO）",
+      "timeSlots": ["下午", "晚上"],
+      "lastActive": "2026-04-20T07:15:00Z",
+      "appointmentCount": 23,
+      "bio": "减脂30斤后爱上健身，喜欢晨跑和瑜伽拉伸"
+    },
+    {
+      "id": "user_3",
+      "nickname": "格斗老陈",
+      "gender": "male",
+      "age": 32,
+      "avatar": "🥊",
+      "goals": ["增肌", "塑形"],
+      "level": "大佬",
+      "activities": ["搏击", "力量"],
+      "gym": "初衷搏击俱乐部",
+      "timeSlots": ["下午", "晚上"],
+      "lastActive": "2026-04-19T21:00:00Z",
+      "appointmentCount": 65,
+      "bio": "泰拳退役运动员，现在教业余爱好者，综合格斗爱好者社群组织者"
+    },
+    {
+      "id": "user_4",
+      "nickname": "瑜伽小姐姐",
+      "gender": "female",
+      "age": 26,
+      "avatar": "🧘‍♀️",
+      "goals": ["塑形"],
+      "level": "进阶",
+      "activities": ["瑜伽"],
+      "gym": "梵音瑜伽（三里屯店）",
+      "timeSlots": ["早晨", "下午"],
+      "lastActive": "2026-04-20T06:00:00Z",
+      "appointmentCount": 31,
+      "bio": "全美瑜伽联盟认证教练，擅长流瑜伽和阿斯汤加"
+    },
+    {
+      "id": "user_5",
+      "nickname": "健身小白阿华",
+      "gender": "male",
+      "age": 22,
+      "avatar": "🏋️",
+      "goals": ["增肌"],
+      "level": "新手",
+      "activities": ["力量"],
+      "gym": "乐刻健身（中关村店）",
+      "timeSlots": ["晚上"],
+      "lastActive": "2026-04-18T20:00:00Z",
+      "appointmentCount": 5,
+      "bio": "健身刚满3个月，主要练胸和背，想找大哥带带我"
+    },
+    {
+      "id": "user_6",
+      "nickname": "晨跑达人琳琳",
+      "gender": "female",
+      "age": 29,
+      "avatar": "🌅",
+      "goals": ["减脂"],
+      "level": "进阶",
+      "activities": ["有氧"],
+      "gym": "户外（奥森公园）",
+      "timeSlots": ["早晨"],
+      "lastActive": "2026-04-20T05:45:00Z",
+      "appointmentCount": 18,
+      "bio": "半马PB145，每周跑4次，找志同道合的跑友一起打卡"
+    },
+    {
+      "id": "user_7",
+      "nickname": "健身教练小王",
+      "gender": "male",
+      "age": 30,
+      "avatar": "🏅",
+      "goals": ["增肌", "塑形"],
+      "level": "大佬",
+      "activities": ["力量", "搏击"],
+      "gym": "一兆韦德（CBD店）",
+      "timeSlots": ["早晨", "下午", "晚上"],
+      "lastActive": "2026-04-20T09:00:00Z",
+      "appointmentCount": 128,
+      "bio": "从业8年健身教练，NSCA-CSCS认证，可带新手入门"
+    },
+    {
+      "id": "user_8",
+      "nickname": "佛系健身阿德",
+      "gender": "male",
+      "age": 35,
+      "avatar": "🧘‍♂️",
+      "goals": ["保持健康"],
+      "level": "进阶",
+      "activities": ["瑜伽", "有氧"],
+      "gym": "家附近健身房",
+      "timeSlots": ["下午"],
+      "lastActive": "2026-04-17T14:00:00Z",
+      "appointmentCount": 12,
+      "bio": "工作忙但每周保证3次训练，不追求大重量，注重体态和健康"
+    },
+    {
+      "id": "user_9",
+      "nickname": "CrossFit爱好者",
+      "gender": "female",
+      "age": 27,
+      "avatar": "🔥",
+      "goals": ["增肌", "塑形"],
+      "level": "进阶",
+      "activities": ["力量", "有氧"],
+      "gym": "CrossFit Mako（望京）",
+      "timeSlots": ["早晨", "晚上"],
+      "lastActive": "2026-04-19T19:30:00Z",
+      "appointmentCount": 29,
+      "bio": "CrossFit Level 1教练，喜欢高强度训练和挑战自我"
+    },
+    {
+      "id": "user_10",
+      "nickname": "上班族健身",
+      "gender": "male",
+      "age": 31,
+      "avatar": "💼",
+      "goals": ["减脂"],
+      "level": "新手",
+      "activities": ["有氧"],
+      "gym": "公司健身房",
+      "timeSlots": ["早晨", "晚上"],
+      "lastActive": "2026-04-19T07:00:00Z",
+      "appointmentCount": 8,
+      "bio": "互联网打工人，下班后和周末健身，主要做有氧和自重训练"
+    },
+    {
+      "id": "user_11",
+      "nickname": "力量举萌新",
+      "gender": "female",
+      "age": 25,
+      "avatar": "🦵",
+      "goals": ["增肌"],
+      "level": "新手",
+      "activities": ["力量"],
+      "gym": "威尔士健身（望京店）",
+      "timeSlots": ["晚上"],
+      "lastActive": "2026-04-18T21:00:00Z",
+      "appointmentCount": 3,
+      "bio": "深蹲60kg、硬拉80kg的新手，想系统学习力量举三大项"
+    },
+    {
+      "id": "user_12",
+      "nickname": "马甲线养成中",
+      "gender": "female",
+      "age": 23,
+      "avatar": "✨",
+      "goals": ["塑形", "减脂"],
+      "level": "进阶",
+      "activities": ["有氧", "瑜伽"],
+      "gym": "超级猩猩（朝外SOHO）",
+      "timeSlots": ["早晨", "晚上"],
+      "lastActive": "2026-04-20T07:30:00Z",
+      "appointmentCount": 15,
+      "bio": "体脂从28%降到22%，还在努力，马甲线指日可待！"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt_1",
+      "fromUser": "user_current",
+      "toUser": "user_1",
+      "datetime": "2026-04-21T19:00:00Z",
+      "note": "想一起练背，顺便请教卧推技巧",
+      "status": "pending",
+      "createdAt": "2026-04-19T10:00:00Z"
+    },
+    {
+      "id": "apt_2",
+      "fromUser": "user_3",
+      "toUser": "user_current",
+      "datetime": "2026-04-22T20:00:00Z",
+      "note": "晚上有空想打拳，约吗？",
+      "status": "confirmed",
+      "createdAt": "2026-04-18T15:00:00Z"
+    },
+    {
+      "id": "apt_3",
+      "fromUser": "user_current",
+      "toUser": "user_4",
+      "datetime": "2026-04-20T08:00:00Z",
+      "note": "瑜伽晨练",
+      "status": "completed",
+      "createdAt": "2026-04-17T20:00:00Z"
+    },
+    {
+      "id": "apt_hist_1",
+      "fromUser": "user_current",
+      "toUser": "user_1",
+      "datetime": "2026-04-15T19:00:00Z",
+      "note": "练背日",
+      "status": "completed",
+      "createdAt": "2026-04-10T10:00:00Z",
+      "gym": "威尔士健身（国贸店）"
+    },
+    {
+      "id": "apt_hist_2",
+      "fromUser": "user_current",
+      "toUser": "user_3",
+      "datetime": "2026-04-10T20:00:00Z",
+      "note": "泰拳对练",
+      "status": "completed",
+      "createdAt": "2026-04-05T15:00:00Z",
+      "gym": "初衷搏击俱乐部"
+    },
+    {
+      "id": "apt_hist_3",
+      "fromUser": "user_current",
+      "toUser": "user_4",
+      "datetime": "2026-04-05T08:00:00Z",
+      "note": "晨间瑜伽",
+      "status": "completed",
+      "createdAt": "2026-04-01T20:00:00Z",
+      "gym": "梵音瑜伽（三里屯店）"
+    },
+    {
+      "id": "apt_hist_4",
+      "fromUser": "user_current",
+      "toUser": "user_2",
+      "datetime": "2026-03-28T19:00:00Z",
+      "note": "有氧加力量",
+      "status": "completed",
+      "createdAt": "2026-03-25T10:00:00Z",
+      "gym": "超级猩猩（望京SOHO）"
+    },
+    {
+      "id": "apt_hist_5",
+      "fromUser": "user_1",
+      "toUser": "user_current",
+      "datetime": "2026-03-22T19:00:00Z",
+      "note": "卧推突破100kg",
+      "status": "completed",
+      "createdAt": "2026-03-20T10:00:00Z",
+      "gym": "威尔士健身（国贸店）"
+    },
+    {
+      "id": "apt_hist_6",
+      "fromUser": "user_current",
+      "toUser": "user_3",
+      "datetime": "2026-03-15T20:00:00Z",
+      "note": "拳法练习",
+      "status": "completed",
+      "createdAt": "2026-03-12T15:00:00Z",
+      "gym": "初衷搏击俱乐部"
+    },
+    {
+      "id": "apt_hist_7",
+      "fromUser": "user_current",
+      "toUser": "user_4",
+      "datetime": "2026-03-08T08:00:00Z",
+      "note": "流瑜伽",
+      "status": "completed",
+      "createdAt": "2026-03-05T20:00:00Z",
+      "gym": "梵音瑜伽（三里屯店）"
+    },
+    {
+      "id": "apt_hist_8",
+      "fromUser": "user_current",
+      "toUser": "user_2",
+      "datetime": "2026-03-01T19:00:00Z",
+      "note": "HIIT训练",
+      "status": "completed",
+      "createdAt": "2026-02-27T10:00:00Z",
+      "gym": "超级猩猩（望京SOHO）"
+    },
+    {
+      "id": "apt_hist_9",
+      "fromUser": "user_current",
+      "toUser": "user_1",
+      "datetime": "2026-02-20T19:00:00Z",
+      "note": "硬拉日",
+      "status": "completed",
+      "createdAt": "2026-02-18T10:00:00Z",
+      "gym": "威尔士健身（国贸店）"
+    },
+    {
+      "id": "apt_hist_10",
+      "fromUser": "user_3",
+      "toUser": "user_current",
+      "datetime": "2026-02-10T20:00:00Z",
+      "note": "腿法训练",
+      "status": "completed",
+      "createdAt": "2026-02-08T15:00:00Z",
+      "gym": "初衷搏击俱乐部"
+    },
+    {
+      "id": "apt_hist_11",
+      "fromUser": "user_current",
+      "toUser": "user_4",
+      "datetime": "2026-02-01T08:00:00Z",
+      "note": "阴瑜伽放松",
+      "status": "completed",
+      "createdAt": "2026-01-30T20:00:00Z",
+      "gym": "梵音瑜伽（三里屯店）"
+    },
+    {
+      "id": "apt_hist_12",
+      "fromUser": "user_current",
+      "toUser": "user_2",
+      "datetime": "2026-01-20T19:00:00Z",
+      "note": "减脂训练",
+      "status": "completed",
+      "createdAt": "2026-01-18T10:00:00Z",
+      "gym": "超级猩猩（望京SOHO）"
+    },
+    {
+      "id": "apt_hist_13",
+      "fromUser": "user_current",
+      "toUser": "user_1",
+      "datetime": "2026-01-10T19:00:00Z",
+      "note": "胸肌训练",
+      "status": "completed",
+      "createdAt": "2026-01-08T10:00:00Z",
+      "gym": "威尔士健身（国贸店）"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_1",
+      "appointmentId": "apt_2",
+      "fromUser": "user_3",
+      "content": "嗨，我是老陈！看到你的约练请求，我这边确认了明晚8点见",
+      "createdAt": "2026-04-18T15:30:00Z"
+    },
+    {
+      "id": "msg_2",
+      "appointmentId": "apt_2",
+      "fromUser": "user_current",
+      "content": "太好了陈哥！我最近想学泰拳，正好可以跟你请教",
+      "createdAt": "2026-04-18T16:00:00Z"
+    },
+    {
+      "id": "msg_3",
+      "appointmentId": "apt_2",
+      "fromUser": "user_3",
+      "content": "没问题！先教你基本站姿和拳法，要穿运动服和手套",
+      "createdAt": "2026-04-18T16:15:00Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review_1",
+      "appointmentId": "apt_3",
+      "fromUserId": "user_current",
+      "toUserId": "user_4",
+      "rating": 5,
+      "tags": ["专业", "守时", "氛围好"],
+      "createdAt": "2026-04-20T10:00:00Z"
+    }
+  ],
+  "contents": [
+    {
+      "id": "content_1",
+      "type": "movement_fix",
+      "title": "硬拉新手最容易犯的3个错误",
+      "body": "新手练硬拉最常见的错误：\n1. 背部圆肩 - 这会导致下背疼痛，一定要在起始姿势时收紧肩胛骨\n2. 杠铃离小腿太远 - 应该是贴近小腿上下移动，减少力矩\n3. 臀部起得太快形成鞠躬姿势 - 应该是臀部膝盖同时伸展",
+      "correctPractice": "正确的硬拉应该是：双脚与肩同宽站立，杠铃贴近小腿，屈膝俯身握住杠铃，全程保持背部平直，通过臀部和大腿后侧发力将重物抬起。",
+      "tags": ["力量"],
+      "authorId": "user_1",
+      "likes": 89,
+      "createdAt": "2026-04-15T10:00:00Z"
+    },
+    {
+      "id": "content_2",
+      "type": "training_note",
+      "title": "我是怎么从零开始打搏击的",
+      "body": "很多人问我，一个普通人能不能学泰拳？答案是当然能！\n\n我是从24岁才开始接触搏击的，当时连跑步都喘。但通过系统训练，现在已经能打完整场比赛了。\n\n新手入门建议：\n1. 先找好教练，别自己瞎练\n2. 前期以体能和技术基础为主，不要急着上强度\n3. 保护装备一定要到位，护膝护踝很重要\n4. 保持耐心，搏击技术需要时间积累",
+      "tags": ["搏击"],
+      "authorId": "user_3",
+      "likes": 156,
+      "createdAt": "2026-04-12T18:00:00Z"
+    },
+    {
+      "id": "content_3",
+      "type": "training_note",
+      "title": "减脂期如何保持肌肉不流失",
+      "body": "减脂最怕的就是掉肌肉，分享几个我一直在用的技巧：\n\n1. 蛋白质摄入要够 - 每公斤体重至少1.6g蛋白质\n2. 力量训练不能停 - 继续做大重量训练给肌肉刺激\n3. 减重速度要慢 - 每周不超过体重的1%\n4. 适当安排欺骗餐 - 维持代谢水平\n\n我用了3个月从82kg减到74kg，肌肉量基本没变。",
+      "tags": ["减脂", "增肌"],
+      "authorId": "user_7",
+      "likes": 234,
+      "createdAt": "2026-04-10T09:00:00Z"
+    },
+    {
+      "id": "content_4",
+      "type": "movement_fix",
+      "title": "卧推时肩胛骨的正确位置",
+      "body": "很多人卧推时肩膀疼痛，大部分是因为肩胛骨没有收紧。\n\n常见错误：\n- 肩膀前伸靠在凳子上\n- 肩胛骨处于放松状态\n- 推起时肩膀过度外展",
+      "correctPractice": "正确做法：躺下后主动把肩胛骨向后向下收紧，像是在背后夹住一支笔。保持这个收紧状态全程推举。肩膀外展角度控制在45-75度之间，不要完全打开。",
+      "tags": ["力量"],
+      "authorId": "user_1",
+      "likes": 67,
+      "createdAt": "2026-04-08T14:00:00Z"
+    },
+    {
+      "id": "content_5",
+      "type": "training_note",
+      "title": "晨跑一年，我收获的不只是马甲线",
+      "body": "跑步带给我的改变远不止体型。\n\n坚持晨跑一年，我收获了：\n- 体脂率从28%降到22%\n- 精力充沛，工作效率提升\n- 养成了早睡早起的好习惯\n- 半马成功完赛\n\n如果你也想开始跑步，建议从跑走结合开始，第一周每次20分钟就够了。关键是坚持，不是拼速度。",
+      "tags": ["有氧", "减脂"],
+      "authorId": "user_6",
+      "likes": 312,
+      "createdAt": "2026-04-05T06:30:00Z"
+    },
+    {
+      "id": "content_6",
+      "type": "training_note",
+      "title": "瑜伽入门：最适合新手的3个体式",
+      "body": "刚开始练瑜伽不用追求高难度体式，以下三个是我带新手必教的：\n\n1. 山式（Tadasana）- 看似简单但能帮助你找到站立时身体的正位\n2. 下犬式（Adho Mukha Svanasana）- 拉伸全身后链，缓解背部紧张\n3. 战士一式（Virabhadrasana I）- 建立腿部力量和平衡感\n\n建议每个体式保持5-8个呼吸，每周练习3次，一个月就能看到明显进步。",
+      "tags": ["瑜伽", "塑形"],
+      "authorId": "user_4",
+      "likes": 178,
+      "createdAt": "2026-04-01T08:00:00Z"
+    },
+    {
+      "id": "content_7",
+      "type": "movement_fix",
+      "title": "深蹲膝盖内扣的矫正方法",
+      "body": "深蹲时膝盖内扣（膝外翻）是导致膝关节损伤的常见原因。\n\n问题根源通常是：\n- 臀中肌力量不足\n- 内收肌过紧\n- 足弓塌陷",
+      "correctPractice": "矫正训练：\n1. 弹力带侧向行走强化臀中肌\n2. 泡沫轴放松内收肌\n3. 坐姿踮脚强化足弓\n4. 深蹲时专注于膝盖指向脚尖方向，可以先对着镜子练习",
+      "tags": ["力量"],
+      "authorId": "user_7",
+      "likes": 145,
+      "createdAt": "2026-03-28T11:00:00Z"
+    }
+  ],
+  "trainingSummaries": [
+    {
+      "id": "summary_1",
+      "appointmentId": "apt_hist_1",
+      "authorId": "user_current",
+      "duration": 90,
+      "bodyParts": ["背", "臂"],
+      "oneSentence": "今天终于感受到了背部的泵感！",
+      "highlight": "阿杰教的划船动作终于找到感觉了",
+      "createdAt": "2026-04-15T21:00:00Z"
+    },
+    {
+      "id": "summary_2",
+      "appointmentId": "apt_hist_2",
+      "authorId": "user_current",
+      "duration": 75,
+      "bodyParts": ["肩", "臂"],
+      "oneSentence": "老陈的直拳真的快到看不清",
+      "highlight": "防守意识进步了，能躲过老陈的三连击",
+      "createdAt": "2026-04-10T22:00:00Z"
+    },
+    {
+      "id": "summary_3",
+      "appointmentId": "apt_hist_3",
+      "authorId": "user_current",
+      "duration": 60,
+      "bodyParts": ["全身"],
+      "oneSentence": "瑜伽让我找回了内心的平静",
+      "highlight": "完成了难度体式萤火虫式",
+      "createdAt": "2026-04-05T09:30:00Z"
+    },
+    {
+      "id": "summary_4",
+      "appointmentId": "apt_hist_4",
+      "authorId": "user_current",
+      "duration": 80,
+      "bodyParts": ["腿", "腹"],
+      "oneSentence": "波比跳做到第15个的时候差点吐出来",
+      "highlight": "小敏说我的平板支撑终于标准了",
+      "createdAt": "2026-03-28T21:00:00Z"
+    },
+    {
+      "id": "summary_5",
+      "appointmentId": "apt_hist_5",
+      "authorId": "user_current",
+      "duration": 95,
+      "bodyParts": ["胸", "臂"],
+      "oneSentence": "100kg卧推！我做到了！",
+      "highlight": "阿杰在旁保护，我终于突破心理障碍",
+      "createdAt": "2026-03-22T21:00:00Z"
+    },
+    {
+      "id": "summary_6",
+      "appointmentId": "apt_hist_6",
+      "authorId": "user_current",
+      "duration": 70,
+      "bodyParts": ["腿", "肩"],
+      "oneSentence": "低扫腿踢到沙袋的感觉太爽了",
+      "highlight": "学会了扫踢的转胯发力",
+      "createdAt": "2026-03-15T22:00:00Z"
+    },
+    {
+      "id": "summary_7",
+      "appointmentId": "apt_hist_7",
+      "authorId": "user_current",
+      "duration": 65,
+      "bodyParts": ["全身"],
+      "oneSentence": "流瑜伽让我彻底放松了下来",
+      "highlight": "头倒立坚持了30秒",
+      "createdAt": "2026-03-08T09:30:00Z"
+    },
+    {
+      "id": "summary_8",
+      "appointmentId": "apt_hist_8",
+      "authorId": "user_current",
+      "duration": 45,
+      "bodyParts": ["有氧"],
+      "oneSentence": "HIIT比跑步累多了但效果拔群",
+      "highlight": "体脂感觉又降了一点",
+      "createdAt": "2026-03-01T20:30:00Z"
+    },
+    {
+      "id": "summary_9",
+      "appointmentId": "apt_hist_9",
+      "authorId": "user_current",
+      "duration": 100,
+      "bodyParts": ["背", "腿"],
+      "oneSentence": "硬拉140kg失败，但下次一定能行",
+      "highlight": "阿杰说我的硬拉技术已经没问题了",
+      "createdAt": "2026-02-20T21:00:00Z"
+    },
+    {
+      "id": "summary_10",
+      "appointmentId": "apt_hist_10",
+      "authorId": "user_current",
+      "duration": 80,
+      "bodyParts": ["腿", "臂"],
+      "oneSentence": "老陈说我这周的膝击力度大了不少",
+      "highlight": "组合拳终于能打出力道了",
+      "createdAt": "2026-02-10T22:00:00Z"
+    },
+    {
+      "id": "summary_11",
+      "appointmentId": "apt_hist_11",
+      "authorId": "user_current",
+      "duration": 55,
+      "bodyParts": ["全身"],
+      "oneSentence": "阴瑜伽深层拉伸，酸痛感全消失了",
+      "highlight": "身心都得到了彻底的放松",
+      "createdAt": "2026-02-01T09:30:00Z"
+    },
+    {
+      "id": "summary_12",
+      "appointmentId": "apt_hist_12",
+      "authorId": "user_current",
+      "duration": 60,
+      "bodyParts": ["有氧", "腹"],
+      "oneSentence": "小敏的减脂操真的很有效",
+      "highlight": "核心力量明显增强了",
+      "createdAt": "2026-01-20T20:30:00Z"
+    },
+    {
+      "id": "summary_13",
+      "appointmentId": "apt_hist_13",
+      "authorId": "user_current",
+      "duration": 85,
+      "bodyParts": ["胸", "臂"],
+      "oneSentence": "新年第一练，胸肌涨了一圈的感觉",
+      "highlight": "上斜卧推终于找到发力感",
+      "createdAt": "2026-01-10T20:30:00Z"
+    }
+  ],
+  "gymCheckIns": [
+    {
+      "id": "checkin_1",
+      "appointmentId": "apt_hist_1",
+      "userId": "user_current",
+      "gymName": "威尔士健身（国贸店）",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "checkin_2",
+      "appointmentId": "apt_hist_2",
+      "userId": "user_current",
+      "gymName": "初衷搏击俱乐部",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "checkin_3",
+      "appointmentId": "apt_hist_3",
+      "userId": "user_current",
+      "gymName": "梵音瑜伽（三里屯店）",
+      "date": "2026-04-05"
+    },
+    {
+      "id": "checkin_4",
+      "appointmentId": "apt_hist_4",
+      "userId": "user_current",
+      "gymName": "超级猩猩（望京SOHO）",
+      "date": "2026-03-28"
+    },
+    {
+      "id": "checkin_5",
+      "appointmentId": "apt_hist_5",
+      "userId": "user_current",
+      "gymName": "威尔士健身（国贸店）",
+      "date": "2026-03-22"
+    },
+    {
+      "id": "checkin_6",
+      "appointmentId": "apt_hist_6",
+      "userId": "user_current",
+      "gymName": "初衷搏击俱乐部",
+      "date": "2026-03-15"
+    },
+    {
+      "id": "checkin_7",
+      "appointmentId": "apt_hist_7",
+      "userId": "user_current",
+      "gymName": "梵音瑜伽（三里屯店）",
+      "date": "2026-03-08"
+    },
+    {
+      "id": "checkin_8",
+      "appointmentId": "apt_hist_8",
+      "userId": "user_current",
+      "gymName": "超级猩猩（望京SOHO）",
+      "date": "2026-03-01"
+    },
+    {
+      "id": "checkin_9",
+      "appointmentId": "apt_hist_9",
+      "userId": "user_current",
+      "gymName": "威尔士健身（国贸店）",
+      "date": "2026-02-20"
+    },
+    {
+      "id": "checkin_10",
+      "appointmentId": "apt_hist_10",
+      "userId": "user_current",
+      "gymName": "初衷搏击俱乐部",
+      "date": "2026-02-10"
+    },
+    {
+      "id": "checkin_11",
+      "appointmentId": "apt_hist_11",
+      "userId": "user_current",
+      "gymName": "梵音瑜伽（三里屯店）",
+      "date": "2026-02-01"
+    },
+    {
+      "id": "checkin_12",
+      "appointmentId": "apt_hist_12",
+      "userId": "user_current",
+      "gymName": "超级猩猩（望京SOHO）",
+      "date": "2026-01-20"
+    },
+    {
+      "id": "checkin_13",
+      "appointmentId": "apt_hist_13",
+      "userId": "user_current",
+      "gymName": "威尔士健身（国贸店）",
+      "date": "2026-01-10"
+    },
+    {
+      "id": "checkin_14",
+      "appointmentId": "apt_hist_1",
+      "userId": "user_1",
+      "gymName": "威尔士健身（国贸店）",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "checkin_15",
+      "appointmentId": "apt_hist_2",
+      "userId": "user_3",
+      "gymName": "初衷搏击俱乐部",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "checkin_16",
+      "appointmentId": "apt_hist_3",
+      "userId": "user_4",
+      "gymName": "梵音瑜伽（三里屯店）",
+      "date": "2026-04-05"
+    },
+    {
+      "id": "checkin_17",
+      "appointmentId": "apt_hist_5",
+      "userId": "user_1",
+      "gymName": "威尔士健身（国贸店）",
+      "date": "2026-03-22"
+    },
+    {
+      "id": "checkin_18",
+      "appointmentId": "apt_hist_6",
+      "userId": "user_3",
+      "gymName": "初衷搏击俱乐部",
+      "date": "2026-03-15"
+    },
+    {
+      "id": "checkin_19",
+      "appointmentId": "apt_hist_7",
+      "userId": "user_4",
+      "gymName": "梵音瑜伽（三里屯店）",
+      "date": "2026-03-08"
+    },
+    {
+      "id": "checkin_20",
+      "appointmentId": "apt_hist_9",
+      "userId": "user_1",
+      "gymName": "威尔士健身（国贸店）",
+      "date": "2026-02-20"
+    },
+    {
+      "id": "checkin_21",
+      "appointmentId": "apt_hist_10",
+      "userId": "user_3",
+      "gymName": "初衷搏击俱乐部",
+      "date": "2026-02-10"
+    },
+    {
+      "id": "checkin_22",
+      "appointmentId": "apt_hist_11",
+      "userId": "user_4",
+      "gymName": "梵音瑜伽（三里屯店）",
+      "date": "2026-02-01"
+    },
+    {
+      "id": "checkin_23",
+      "appointmentId": "apt_hist_4",
+      "userId": "user_2",
+      "gymName": "超级猩猩（望京SOHO）",
+      "date": "2026-03-28"
+    },
+    {
+      "id": "checkin_24",
+      "appointmentId": "apt_hist_8",
+      "userId": "user_2",
+      "gymName": "超级猩猩（望京SOHO）",
+      "date": "2026-03-01"
+    },
+    {
+      "id": "checkin_25",
+      "appointmentId": "apt_hist_12",
+      "userId": "user_2",
+      "gymName": "超级猩猩（望京SOHO）",
+      "date": "2026-01-20"
+    }
+  ],
+  "circles": [
+    {
+      "id": "circle_1",
+      "name": "背部兄弟团",
+      "emoji": "💪",
+      "memberIds": ["user_current", "user_1", "user_3"],
+      "createdAt": "2026-03-01T10:00:00Z",
+      "totalTrainings": 11
+    },
+    {
+      "id": "circle_2",
+      "name": "减脂小队",
+      "emoji": "🔥",
+      "memberIds": ["user_current", "user_2", "user_4"],
+      "createdAt": "2026-03-15T10:00:00Z",
+      "totalTrainings": 6
+    }
+  ],
+  "circleStories": [
+    {
+      "id": "story_1",
+      "circleId": "circle_1",
+      "type": "milestone",
+      "content": "背部兄弟团 成立了",
+      "relatedUserIds": ["user_current", "user_1", "user_3"],
+      "milestone": 3,
+      "createdAt": "2026-03-01T10:00:00Z"
+    },
+    {
+      "id": "story_2",
+      "circleId": "circle_1",
+      "type": "appointment_completed",
+      "content": "和阿杰一起突破了硬拉新PR",
+      "relatedUserIds": ["user_current", "user_1"],
+      "appointmentId": "apt_hist_5",
+      "createdAt": "2026-03-22T21:00:00Z"
+    },
+    {
+      "id": "story_3",
+      "circleId": "circle_1",
+      "type": "training_summary",
+      "content": "今天终于感受到了背部的泵感！",
+      "relatedUserIds": ["user_current"],
+      "appointmentId": "apt_hist_1",
+      "createdAt": "2026-04-15T21:00:00Z"
+    },
+    {
+      "id": "story_4",
+      "circleId": "circle_1",
+      "type": "milestone",
+      "content": "累计共同训练突破10次 🎉",
+      "relatedUserIds": ["user_current", "user_1", "user_3"],
+      "milestone": 10,
+      "createdAt": "2026-04-10T22:00:00Z"
+    },
+    {
+      "id": "story_5",
+      "circleId": "circle_1",
+      "type": "training_summary",
+      "content": "老陈的直拳真的快到看不清",
+      "relatedUserIds": ["user_current", "user_3"],
+      "appointmentId": "apt_hist_2",
+      "createdAt": "2026-04-10T22:00:00Z"
+    },
+    {
+      "id": "story_6",
+      "circleId": "circle_2",
+      "type": "milestone",
+      "content": "减脂小队 成立了",
+      "relatedUserIds": ["user_current", "user_2", "user_4"],
+      "milestone": 3,
+      "createdAt": "2026-03-15T10:00:00Z"
+    },
+    {
+      "id": "story_7",
+      "circleId": "circle_2",
+      "type": "training_summary",
+      "content": "瑜伽让我找回了内心的平静",
+      "relatedUserIds": ["user_current", "user_4"],
+      "appointmentId": "apt_hist_3",
+      "createdAt": "2026-04-05T09:30:00Z"
+    },
+    {
+      "id": "story_8",
+      "circleId": "circle_2",
+      "type": "training_summary",
+      "content": "波比跳做到第15个的时候差点吐出来",
+      "relatedUserIds": ["user_current", "user_2"],
+      "appointmentId": "apt_hist_4",
+      "createdAt": "2026-03-28T21:00:00Z"
+    },
+    {
+      "id": "story_9",
+      "circleId": "circle_2",
+      "type": "milestone",
+      "content": "累计共同训练突破5次 💪",
+      "relatedUserIds": ["user_current", "user_2", "user_4"],
+      "milestone": 5,
+      "createdAt": "2026-04-05T09:30:00Z"
+    }
+  ],
+  "userSettings": {
+    "user_current": {
+      "shareEnabled": false,
+      "likesGiven": []
+    }
+  }
+}
